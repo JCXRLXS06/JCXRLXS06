@@ -64,6 +64,8 @@ side_project: CaDaBit (diseño y mantenimiento web)
 
 ## 📂 Repositorios
 
+- 🧰 [sysadmin-toolkit](https://github.com/JCXRLXS06/sysadmin-toolkit): web interactiva y scripts de redes, ciberseguridad, sistemas y SQL.
+
 - ⚙️ [n8n-automatizaciones](https://github.com/JCXRLXS06/n8n-automatizaciones): monitor de webs, avisos de errores y formulario con Telegram.
 - 🪟 [ad-powershell](https://github.com/JCXRLXS06/ad-powershell): alta, auditoría y baja de usuarios en Active Directory.
 - 🐳 [docker-apache-vhosts](https://github.com/JCXRLXS06/docker-apache-vhosts): Apache multisitio con HTTPS y hardening.
