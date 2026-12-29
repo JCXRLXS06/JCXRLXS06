@@ -64,8 +64,8 @@ side_project: CaDaBit (diseño y mantenimiento web)
 
 ## 📂 Repositorios
 
-- ⚙️ [n8n-automatizaciones](https://github.com/JCXRLXS06/n8n-automatizaciones): plantillas de n8n.
-- 🪟 [ad-powershell](https://github.com/JCXRLXS06/ad-powershell): alta masiva de usuarios en Active Directory.
-- 🐳 [docker-apache-vhosts](https://github.com/JCXRLXS06/docker-apache-vhosts): virtual hosts de Apache en Docker.
+- ⚙️ [n8n-automatizaciones](https://github.com/JCXRLXS06/n8n-automatizaciones): monitor de webs, avisos de errores y formulario con Telegram.
+- 🪟 [ad-powershell](https://github.com/JCXRLXS06/ad-powershell): alta, auditoría y baja de usuarios en Active Directory.
+- 🐳 [docker-apache-vhosts](https://github.com/JCXRLXS06/docker-apache-vhosts): Apache multisitio con HTTPS y hardening.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,50:7b2cbf,100:e63946&height=100&section=footer" width="100%" alt=""/>
